@@ -3,6 +3,12 @@
 Faqat kod ichida — ilova UI'sida ko'rsatilmaydi. `package.json`dagi `version` git'ga
 push qilinganda oshiriladi. Shu paytgacha to'plangan o'zgarishlar "Chiqarilmagan"da.
 
+## 0.5.1 — 2026-12-10
+
+- **`/api/health`** — sessiyasiz holat endpoint'i (monitoring hub uchun): o'z bazamiz va `project`
+  bazasi tekshiriladi, biri ishlamasa HTTP 503. Middleware uni login'ga yo'naltirmaydi.
+  HTTP testlariga `health.mjs` to'plami qo'shildi.
+
 ## 0.5.0 — 2026-11-06
 
 - **Rollarga qarab sahifalarga kirish** (foydalanuvchi qarori): super admin "Foydalanuvchilar → Rollar"

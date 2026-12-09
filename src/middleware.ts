@@ -22,5 +22,5 @@ export default auth((req) => {
 });
 
 export const config = {
-  matcher: ["/((?!api/auth|api/warm|_next/static|_next/image|favicon.ico|.*\\.svg$).*)"],
+  matcher: ["/((?!api/auth|api/warm|api/health|_next/static|_next/image|favicon.ico|.*\\.svg$).*)"],
 };

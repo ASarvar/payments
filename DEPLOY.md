@@ -209,6 +209,9 @@ volume yo'q, lekin odat bo'lib qolmasin (obyektlar ilovasida u butun bazani o'ch
 ## Tekshirish
 
 - `https://davijara.uz/payments` → login sahifasi.
+- `https://davijara.uz/payments/api/health` → `{"status":"ok",...}` (sessiyasiz). `db` — o'z bazamiz,
+  `project` — to'lovlar bazasi (`readOnly()` orqali `SELECT 1`). Biri ishlamasa — HTTP 503 va `"status":"down"`.
+  Monitoring hub shu manzilni har daqiqada tekshiradi.
 - Kirgandan keyin "Umumiy ko'rinish" 12 kanal matritsasini ko'rsatadi. "To'lovlar bazasiga
   ulanib bo'lmadi" chiqsa — `pg_hba.conf` va `PROJECT_DATABASE_URL` ni tekshiring:
   `docker compose logs web | tail`.

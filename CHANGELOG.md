@@ -3,6 +3,12 @@
 Faqat kod ichida — ilova UI'sida ko'rsatilmaydi. `package.json`dagi `version` git'ga
 push qilinganda oshiriladi. Shu paytgacha to'plangan o'zgarishlar "Chiqarilmagan"da.
 
+## 0.5.2 — 2026-12-11
+
+- **Xavfsizlik:** Next.js 15.5.22 → 15.5.29. Critical zaifliklar yopildi (Windows serverda va AVIF rasm
+  optimizatsiyasida autentifikatsiyasiz masofadan kod ishga tushirish). Kod o'zgarmadi; `package-lock.json`
+  Linux'da qayta yaratildi.
+
 ## 0.5.1 — 2026-12-10
 
 - **`/api/health`** — sessiyasiz holat endpoint'i (monitoring hub uchun): o'z bazamiz va `project`
